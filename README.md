@@ -1,6 +1,6 @@
 # Little Lemon Restaurant 
 
-A dynamic concept resaurant website made using Django, SQLite, and Python.
+A dynamic concept restaurant website made using Django, SQLite, and Python.
 
 ## Preview
 
